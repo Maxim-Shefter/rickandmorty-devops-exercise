@@ -1,6 +1,6 @@
 # Rick and Morty: alive humans from Earth
 
-![ci](https://github.com/maxyana84-lab/rickandmorty-devops-exercise/actions/workflows/ci.yml/badge.svg)
+![ci](https://github.com/Maxim-Shefter/rickandmorty-devops-exercise/actions/workflows/ci.yml/badge.svg)
 
 A script and a small REST service that query the [Rick and Morty API](https://rickandmortyapi.com/documentation/#rest),
 keep the characters that are **Human**, **Alive** and from **Earth**, and return `Name`, `Location` and `Image`
@@ -12,7 +12,7 @@ Rick Sanchez,Citadel of Ricks,https://rickandmortyapi.com/api/character/avatar/1
 ```
 
 ## Example result
-The first run of the workflow ([run #1](https://github.com/maxyana84-lab/rickandmorty-devops-exercise/actions/runs/42401638396),
+The first run of the workflow ([run #1](https://github.com/Maxim-Shefter/rickandmorty-devops-exercise/actions/runs/42401638396),
 7 November 2026) found **104** characters in the live API. The first rows of the CSV (the whole file is attached to the
 run as the `characters-csv` artifact):
 
